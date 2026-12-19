@@ -1,8 +1,10 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/banner.svg" alt="Virtual Plain" width="100%">
+  <a href="https://virtualplain.cc/"><img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/banner.svg" alt="Virtual Plain" width="100%"></a>
 </h1>
 
 Virtual Plain is a one-person technology studio building tools for engineers. I started it as a home for software I use in my own projects.
+
+[virtualplain.cc](https://virtualplain.cc/) · [Writing](https://virtualplain.cc/writing/)
 
 ## Forgetmenot
 
@@ -15,4 +17,4 @@ fmn recall "Why did we pick this database?"
 
 The question never mentions SQLite. Forgetmenot still finds the note.
 
-[Install Forgetmenot](https://github.com/virtualplain/forgetmenot#install) · [Read the command reference](https://github.com/virtualplain/forgetmenot#usage) · [Report an issue](https://github.com/virtualplain/forgetmenot/issues)
+[Install Forgetmenot](https://virtualplain.cc/forgetmenot/docs/) · [Read the command reference](https://github.com/virtualplain/forgetmenot#usage) · [Report an issue](https://github.com/virtualplain/forgetmenot/issues)
