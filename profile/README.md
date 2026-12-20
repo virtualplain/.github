@@ -2,7 +2,7 @@
   <a href="https://virtualplain.cc/"><img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/banner.svg" alt="Virtual Plain" width="100%"></a>
 </h1>
 
-Virtual Plain is a one-person technology studio building tools for engineers. I started it as a home for software I use in my own projects.
+Virtual Plain is a technology studio building tools for engineers. I started it as a home for software I use in my own projects.
 
 [virtualplain.cc](https://virtualplain.cc/) · [Writing](https://virtualplain.cc/writing/)
 
