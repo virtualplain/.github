@@ -2,11 +2,25 @@
   <a href="https://virtualplain.cc/"><img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/banner.svg" alt="Virtual Plain — Tools for engineers." width="100%"></a>
 </h1>
 
-Virtual Plain is a technology studio building tools for engineers. I started it as a home for software I use in my own projects.
+Virtual Plain is an independent technology studio building modern software with a focus on simplicity, usability and security.
 
-[Website](https://virtualplain.cc/) · [Writing](https://virtualplain.cc/writing/)
+[Website](https://virtualplain.cc/) · [Writing](https://virtualplain.cc/writing/) · [About](https://virtualplain.cc/about/)
 
 ## Projects
+
+### <img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/straddle.svg" width="24" height="24" align="absmiddle" alt=""> Straddle
+
+Run your coding agent in an isolated Linux microVM. Review its commits before you merge.
+
+```sh
+brew install virtualplain/tap/straddle
+cd ~/code/shop
+straddle go
+```
+
+Straddle is in beta. You’ll need a Mac with Apple silicon and macOS 15 or later. It works with Claude Code today.
+
+[Website](https://virtualplain.cc/straddle/) · [Documentation](https://virtualplain.cc/straddle/docs/) · [Releases](https://github.com/virtualplain/straddle-releases/releases) · [Report an issue](https://github.com/virtualplain/straddle-releases/issues)
 
 ### <img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/forgetmenot.svg" width="24" height="24" align="absmiddle" alt=""> Forgetmenot
 
@@ -36,5 +50,13 @@ Run `pplz` on its own to open the interactive menu.
 
 ## Writing
 
-[Finding a note when you’ve forgotten the words](https://virtualplain.cc/writing/finding-notes/)<br>
-A small experiment with offline semantic search in Forgetmenot.
+[How to sandbox a coding agent](https://virtualplain.cc/writing/how-to-sandbox-a-coding-agent/)<br>
+Compare worktrees, built-in sandboxes, containers and microVMs. Then test what your own setup lets an agent read, change and contact.
+
+[Two agents, one machine. Beyond Git worktrees.](https://virtualplain.cc/writing/beyond-git-worktrees/)<br>
+Give two coding agents the same bug, the same starting commit and the same port. Compare their fixes without disturbing your checkout.
+
+[The second time you copy a file](https://virtualplain.cc/writing/second-command/)<br>
+A terminal menu can teach you the command that replaces it.
+
+[All writing](https://virtualplain.cc/writing/)
