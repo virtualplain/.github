@@ -1,5 +1,5 @@
 <h1>
-  <a href="https://virtualplain.cc/"><img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/banner.svg" alt="Virtual Plain — Tools for engineers." width="100%"></a>
+  <a href="https://virtualplain.cc/"><img src="https://raw.githubusercontent.com/virtualplain/.github/main/profile/banner.svg" alt="Virtual Plain — Complex technology. Made simple." width="100%"></a>
 </h1>
 
 Virtual Plain is an independent technology studio building modern software with a focus on simplicity, usability and security.
